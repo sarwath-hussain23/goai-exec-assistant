@@ -1,0 +1,6 @@
+eval-runs/
+plugin/evals/results/
+plugin/results.json
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "name": "goai",
+  "owner": {
+    "name": "GoAI"
+  },
+  "plugins": [
+    {
+      "name": "goai-exec-assistant",
+      "source": "./plugin",
+      "description": "An executive assistant for Claude. It sorts mail, watches the calendar, drafts replies and asks before it acts."
+    }
+  ]
+}

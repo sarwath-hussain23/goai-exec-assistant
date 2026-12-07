@@ -1,0 +1,18 @@
+{
+  "name": "goai-exec-assistant",
+  "version": "1.0.0",
+  "description": "GoAI Executive Assistant. A 30-minute setup, then a daily brief, an evening close and a weekly review. It reads mail, calendar and files, drafts replies, and asks before it acts. Week 1 is read-only and drafts only.",
+  "author": {
+    "name": "GoAI"
+  },
+  "keywords": [
+    "executive-assistant",
+    "chief-of-staff",
+    "gmail",
+    "google-calendar",
+    "google-drive",
+    "daily-brief",
+    "inbox-triage"
+  ],
+  "license": "Proprietary"
+}
