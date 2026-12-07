@@ -1,5 +1,6 @@
-# GoAI Executive Assistant (for GoAI staff)
+# GoAI Executive Assistant
 
+A Claude Code plugin. It gives a non-technical executive an assistant for Gmail, Google Calendar and Google Drive. It reads first, drafts in the executive's own tone, and asks before it acts.
 
 ## How it works
 
@@ -11,7 +12,7 @@
 
 Diagram made with Floorplan.
 
-A Claude Code plugin. It gives a non-technical executive an assistant for Gmail, Google Calendar and Google Drive.
+## Details
 
 - Product: `plugin/`. Marketplace: `.claude-plugin/marketplace.json` (name `goai`).
 - Install: `/plugin marketplace add <path-or-repo>`, then `/plugin install goai-exec-assistant@goai`.
