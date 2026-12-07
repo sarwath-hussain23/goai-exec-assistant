@@ -7,7 +7,16 @@ Version 1.0.0 test. Week 1 is read-only and drafts only. Nothing is sent for you
 2. No GitHub account is needed: the repo is public.
 3. Fill in the intake card (`INTAKE-CARD.md`, attached, about 10 minutes). Send it back to GoAI one day before the setup call.
 
-## Install (Part 2 of the manual)
+## Easiest way: let your Claude install it
+Open the Claude desktop app, Code tab, and paste this one message:
+
+```
+Install the GoAI Executive Assistant plugin for me: run `claude plugin marketplace add sarwath-hussain23/goai-exec-assistant`, then `claude plugin install goai-exec-assistant@goai`. Tell me when it is done and remind me to restart the app.
+```
+
+Then restart the app, connect Google (below), and type `/goai-exec-assistant:setup`.
+
+## Install by hand (Part 2 of the manual)
 In the Claude desktop app, Code tab, paste each line and press Enter:
 
 ```
